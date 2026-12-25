@@ -1,0 +1,6 @@
+base = int(input("Enter base: "))
+exponent = int(input("Enter exponent: "))
+power = 1
+for i in range(exponent):
+    power = power * base
+print("Power =", power)
